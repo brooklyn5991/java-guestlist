@@ -1,1 +1,1 @@
-This program is to check if a guest is in a list. so the program asks the guest for the name then runs through data.txt file to check if the user exist in the file
+A robust console-based application that parses external text data and provides a real-time search interface. This project demonstrates the ability to bridge the gap between File Systems and In-Memory Data Structures.
